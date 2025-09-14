@@ -412,9 +412,6 @@ function setupKidsDanceClassSelection() {
 
 // 曜日制限機能
 function setupDayRestrictions() {
-    // HipHop: 水曜（3）
-    updateDateRestrictions('hiphop-date', [3]);
-    
     // エアロビクス: 水曜（3）
     updateDateRestrictions('aerobics-date', [3]);
     
@@ -488,12 +485,6 @@ function formatBookingMessage(lessonType, bookingData) {
             message += `📚 学年: ${bookingData.grade}\n`;
             break;
             
-        case 'hiphop':
-            message += `🎵 レッスン: HipHop\n`;
-            message += `📅 日時: ${formatDate(bookingData.date)} 19:40-20:40\n`;
-            message += `👥 人数: ${bookingData.participants}名\n`;
-            message += `👤 参加者: ${bookingData.names}\n`;
-            break;
             
         case 'aerobics':
             message += `💃 レッスン: エアロビクス\n`;
